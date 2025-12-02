@@ -1,0 +1,20 @@
+
+.card {
+    font-style: oblique;
+    color: rgb(5, 20, 69);
+    width: 300px;
+    padding: 30px;
+    margin: 80px auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.25); 
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border-radius: 15px;
+}
+
+
+body {
+    background-image: url("./img/fondo.png");
+    background-size: cover;
+}
+
